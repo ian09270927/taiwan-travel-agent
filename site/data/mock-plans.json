@@ -1,0 +1,567 @@
+{
+  "schema_version": "1.1",
+  "status": "教學模擬方案；非正式商品或報價",
+  "notice": "模擬資料，非正式商品／報價。景點核心事實引用真實研究；方案、強度與價格為虛構設定。",
+  "plans": [
+    {
+      "id": "MOCK-001",
+      "title": "把好奇心帶進科學館",
+      "is_mock": true,
+      "audience": [
+        "親子"
+      ],
+      "days": 1,
+      "budget_per_person_twd": 1800,
+      "price_basis": "每人整趟模擬估算，含虛構規劃與交通占位項，不含實際門票、餐食、住宿及保險；非正式報價。",
+      "price_unit": "TWD/person/trip",
+      "price_includes": [
+        "示範規劃費（虛構）",
+        "示範交通費占位（未核實）"
+      ],
+      "price_excludes": [
+        "實際門票",
+        "餐食",
+        "住宿",
+        "保險及個人消費"
+      ],
+      "pricing_assumptions": [
+        "為規則匹配教學刻意設定的數字，不依官方價格推算",
+        "不區分成人兒童、不代表庫存或出團承諾"
+      ],
+      "styles": [
+        "科學探索"
+      ],
+      "activity_level": "中",
+      "research_ids": [
+        "TW-005"
+      ],
+      "itinerary": [
+        {
+          "day_index": 1,
+          "research_ids": [
+            "TW-005"
+          ],
+          "description": "示範安排：以國立臺灣科學教育館為主題，討論觀景與休息節奏。實際動線、車程、停留及可參加項目待確認。"
+        }
+      ],
+      "event_requirements": [],
+      "pending_confirmation": [
+        "實際費用與包含內容",
+        "出遊日開放與臨時公告",
+        "交通、移動與休息動線",
+        "可及性、供應及適用年齡"
+      ],
+      "reviewed_on": "2026-10-20"
+    },
+    {
+      "id": "MOCK-002",
+      "title": "海岸的岩石觀察課",
+      "is_mock": true,
+      "audience": [
+        "親子"
+      ],
+      "days": 1,
+      "budget_per_person_twd": 2200,
+      "price_basis": "每人整趟模擬估算，含虛構規劃與交通占位項，不含實際門票、餐食、住宿及保險；非正式報價。",
+      "price_unit": "TWD/person/trip",
+      "price_includes": [
+        "示範規劃費（虛構）",
+        "示範交通費占位（未核實）"
+      ],
+      "price_excludes": [
+        "實際門票",
+        "餐食",
+        "住宿",
+        "保險及個人消費"
+      ],
+      "pricing_assumptions": [
+        "為規則匹配教學刻意設定的數字，不依官方價格推算",
+        "不區分成人兒童、不代表庫存或出團承諾"
+      ],
+      "styles": [
+        "自然觀景"
+      ],
+      "activity_level": "中",
+      "research_ids": [
+        "TW-001"
+      ],
+      "itinerary": [
+        {
+          "day_index": 1,
+          "research_ids": [
+            "TW-001"
+          ],
+          "description": "示範安排：以女王頭（野柳地質公園）為主題，討論觀景與休息節奏。實際動線、車程、停留及可參加項目待確認。"
+        }
+      ],
+      "event_requirements": [],
+      "pending_confirmation": [
+        "實際費用與包含內容",
+        "出遊日開放與臨時公告",
+        "交通、移動與休息動線",
+        "可及性、供應及適用年齡"
+      ],
+      "reviewed_on": "2026-10-20"
+    },
+    {
+      "id": "MOCK-003",
+      "title": "大鵬灣環境探索筆記",
+      "is_mock": true,
+      "audience": [
+        "親子"
+      ],
+      "days": 1,
+      "budget_per_person_twd": 2400,
+      "price_basis": "每人整趟模擬估算，含虛構規劃與交通占位項，不含實際門票、餐食、住宿及保險；非正式報價。",
+      "price_unit": "TWD/person/trip",
+      "price_includes": [
+        "示範規劃費（虛構）",
+        "示範交通費占位（未核實）"
+      ],
+      "price_excludes": [
+        "實際門票",
+        "餐食",
+        "住宿",
+        "保險及個人消費"
+      ],
+      "pricing_assumptions": [
+        "為規則匹配教學刻意設定的數字，不依官方價格推算",
+        "不區分成人兒童、不代表庫存或出團承諾"
+      ],
+      "styles": [
+        "自然觀景"
+      ],
+      "activity_level": "低",
+      "research_ids": [
+        "TW-004"
+      ],
+      "itinerary": [
+        {
+          "day_index": 1,
+          "research_ids": [
+            "TW-004"
+          ],
+          "description": "示範安排：以大鵬灣遊客中心為主題，討論觀景與休息節奏。實際動線、車程、停留及可參加項目待確認。"
+        }
+      ],
+      "event_requirements": [],
+      "pending_confirmation": [
+        "實際費用與包含內容",
+        "出遊日開放與臨時公告",
+        "交通、移動與休息動線",
+        "可及性、供應及適用年齡"
+      ],
+      "reviewed_on": "2026-10-20"
+    },
+    {
+      "id": "MOCK-004",
+      "title": "向山・留白的湖景時光",
+      "is_mock": true,
+      "audience": [
+        "情侶"
+      ],
+      "days": 1,
+      "budget_per_person_twd": 2600,
+      "price_basis": "每人整趟模擬估算，含虛構規劃與交通占位項，不含實際門票、餐食、住宿及保險；非正式報價。",
+      "price_unit": "TWD/person/trip",
+      "price_includes": [
+        "示範規劃費（虛構）",
+        "示範交通費占位（未核實）"
+      ],
+      "price_excludes": [
+        "實際門票",
+        "餐食",
+        "住宿",
+        "保險及個人消費"
+      ],
+      "pricing_assumptions": [
+        "為規則匹配教學刻意設定的數字，不依官方價格推算",
+        "不區分成人兒童、不代表庫存或出團承諾"
+      ],
+      "styles": [
+        "自然觀景",
+        "文化建築"
+      ],
+      "activity_level": "低",
+      "research_ids": [
+        "TW-002"
+      ],
+      "itinerary": [
+        {
+          "day_index": 1,
+          "research_ids": [
+            "TW-002"
+          ],
+          "description": "示範安排：以向山遊客中心為主題，討論觀景與休息節奏。實際動線、車程、停留及可參加項目待確認。"
+        }
+      ],
+      "event_requirements": [],
+      "pending_confirmation": [
+        "實際費用與包含內容",
+        "出遊日開放與臨時公告",
+        "交通、移動與休息動線",
+        "可及性、供應及適用年齡"
+      ],
+      "reviewed_on": "2026-10-20"
+    },
+    {
+      "id": "MOCK-005",
+      "title": "北投・兩人的建築散記",
+      "is_mock": true,
+      "audience": [
+        "情侶"
+      ],
+      "days": 1,
+      "budget_per_person_twd": 1800,
+      "price_basis": "每人整趟模擬估算，含虛構規劃與交通占位項，不含實際門票、餐食、住宿及保險；非正式報價。",
+      "price_unit": "TWD/person/trip",
+      "price_includes": [
+        "示範規劃費（虛構）",
+        "示範交通費占位（未核實）"
+      ],
+      "price_excludes": [
+        "實際門票",
+        "餐食",
+        "住宿",
+        "保險及個人消費"
+      ],
+      "pricing_assumptions": [
+        "為規則匹配教學刻意設定的數字，不依官方價格推算",
+        "不區分成人兒童、不代表庫存或出團承諾"
+      ],
+      "styles": [
+        "文化建築"
+      ],
+      "activity_level": "中",
+      "research_ids": [
+        "TW-003"
+      ],
+      "itinerary": [
+        {
+          "day_index": 1,
+          "research_ids": [
+            "TW-003"
+          ],
+          "description": "示範安排：以北投溫泉博物館為主題，討論觀景與休息節奏。實際動線、車程、停留及可參加項目待確認。"
+        }
+      ],
+      "event_requirements": [],
+      "pending_confirmation": [
+        "實際費用與包含內容",
+        "出遊日開放與臨時公告",
+        "交通、移動與休息動線",
+        "可及性、供應及適用年齡"
+      ],
+      "reviewed_on": "2026-10-20"
+    },
+    {
+      "id": "MOCK-006",
+      "title": "海岸・一起看見地景",
+      "is_mock": true,
+      "audience": [
+        "情侶"
+      ],
+      "days": 1,
+      "budget_per_person_twd": 2200,
+      "price_basis": "每人整趟模擬估算，含虛構規劃與交通占位項，不含實際門票、餐食、住宿及保險；非正式報價。",
+      "price_unit": "TWD/person/trip",
+      "price_includes": [
+        "示範規劃費（虛構）",
+        "示範交通費占位（未核實）"
+      ],
+      "price_excludes": [
+        "實際門票",
+        "餐食",
+        "住宿",
+        "保險及個人消費"
+      ],
+      "pricing_assumptions": [
+        "為規則匹配教學刻意設定的數字，不依官方價格推算",
+        "不區分成人兒童、不代表庫存或出團承諾"
+      ],
+      "styles": [
+        "自然觀景"
+      ],
+      "activity_level": "中",
+      "research_ids": [
+        "TW-001"
+      ],
+      "itinerary": [
+        {
+          "day_index": 1,
+          "research_ids": [
+            "TW-001"
+          ],
+          "description": "示範安排：以女王頭（野柳地質公園）為主題，討論觀景與休息節奏。實際動線、車程、停留及可參加項目待確認。"
+        }
+      ],
+      "event_requirements": [],
+      "pending_confirmation": [
+        "實際費用與包含內容",
+        "出遊日開放與臨時公告",
+        "交通、移動與休息動線",
+        "可及性、供應及適用年齡"
+      ],
+      "reviewed_on": "2026-10-20"
+    },
+    {
+      "id": "MOCK-007",
+      "title": "向山・兩天的文化留白",
+      "is_mock": true,
+      "audience": [
+        "情侶"
+      ],
+      "days": 2,
+      "budget_per_person_twd": 4600,
+      "price_basis": "每人整趟模擬估算，含虛構規劃與交通占位項，不含實際門票、餐食、住宿及保險；非正式報價。",
+      "price_unit": "TWD/person/trip",
+      "price_includes": [
+        "示範規劃費（虛構）",
+        "示範交通費占位（未核實）"
+      ],
+      "price_excludes": [
+        "實際門票",
+        "餐食",
+        "住宿",
+        "保險及個人消費"
+      ],
+      "pricing_assumptions": [
+        "為規則匹配教學刻意設定的數字，不依官方價格推算",
+        "不區分成人兒童、不代表庫存或出團承諾"
+      ],
+      "styles": [
+        "自然觀景",
+        "文化建築"
+      ],
+      "activity_level": "低",
+      "research_ids": [
+        "TW-002"
+      ],
+      "itinerary": [
+        {
+          "day_index": 1,
+          "research_ids": [
+            "TW-002"
+          ],
+          "description": "示範安排：以向山遊客中心為主題，討論觀景與休息節奏。實際動線、車程、停留及可參加項目待確認。"
+        },
+        {
+          "day_index": 2,
+          "research_ids": [
+            "TW-002"
+          ],
+          "description": "示範安排：以向山遊客中心為主題，討論文化展示參觀及自由停留；未核實當日開放。實際動線、車程、停留及可參加項目待確認。"
+        }
+      ],
+      "event_requirements": [],
+      "pending_confirmation": [
+        "實際費用與包含內容",
+        "出遊日開放與臨時公告",
+        "交通、移動與休息動線",
+        "可及性、供應及適用年齡"
+      ],
+      "reviewed_on": "2026-10-20"
+    },
+    {
+      "id": "MOCK-008",
+      "title": "向山・自己的觀景步調",
+      "is_mock": true,
+      "audience": [
+        "熟齡"
+      ],
+      "days": 1,
+      "budget_per_person_twd": 2400,
+      "price_basis": "每人整趟模擬估算，含虛構規劃與交通占位項，不含實際門票、餐食、住宿及保險；非正式報價。",
+      "price_unit": "TWD/person/trip",
+      "price_includes": [
+        "示範規劃費（虛構）",
+        "示範交通費占位（未核實）"
+      ],
+      "price_excludes": [
+        "實際門票",
+        "餐食",
+        "住宿",
+        "保險及個人消費"
+      ],
+      "pricing_assumptions": [
+        "為規則匹配教學刻意設定的數字，不依官方價格推算",
+        "不區分成人兒童、不代表庫存或出團承諾"
+      ],
+      "styles": [
+        "自然觀景",
+        "文化建築"
+      ],
+      "activity_level": "低",
+      "research_ids": [
+        "TW-002"
+      ],
+      "itinerary": [
+        {
+          "day_index": 1,
+          "research_ids": [
+            "TW-002"
+          ],
+          "description": "示範安排：以向山遊客中心為主題，討論觀景與休息節奏。實際動線、車程、停留及可參加項目待確認。"
+        }
+      ],
+      "event_requirements": [],
+      "pending_confirmation": [
+        "實際費用與包含內容",
+        "出遊日開放與臨時公告",
+        "交通、移動與休息動線",
+        "可及性、供應及適用年齡"
+      ],
+      "reviewed_on": "2026-10-20"
+    },
+    {
+      "id": "MOCK-009",
+      "title": "北投・歷史建築慢讀",
+      "is_mock": true,
+      "audience": [
+        "熟齡"
+      ],
+      "days": 1,
+      "budget_per_person_twd": 1800,
+      "price_basis": "每人整趟模擬估算，含虛構規劃與交通占位項，不含實際門票、餐食、住宿及保險；非正式報價。",
+      "price_unit": "TWD/person/trip",
+      "price_includes": [
+        "示範規劃費（虛構）",
+        "示範交通費占位（未核實）"
+      ],
+      "price_excludes": [
+        "實際門票",
+        "餐食",
+        "住宿",
+        "保險及個人消費"
+      ],
+      "pricing_assumptions": [
+        "為規則匹配教學刻意設定的數字，不依官方價格推算",
+        "不區分成人兒童、不代表庫存或出團承諾"
+      ],
+      "styles": [
+        "文化建築"
+      ],
+      "activity_level": "中",
+      "research_ids": [
+        "TW-003"
+      ],
+      "itinerary": [
+        {
+          "day_index": 1,
+          "research_ids": [
+            "TW-003"
+          ],
+          "description": "示範安排：以北投溫泉博物館為主題，討論觀景與休息節奏。實際動線、車程、停留及可參加項目待確認。"
+        }
+      ],
+      "event_requirements": [],
+      "pending_confirmation": [
+        "實際費用與包含內容",
+        "出遊日開放與臨時公告",
+        "交通、移動與休息動線",
+        "可及性、供應及適用年齡"
+      ],
+      "reviewed_on": "2026-10-20"
+    },
+    {
+      "id": "MOCK-010",
+      "title": "大鵬灣・環境資訊慢讀",
+      "is_mock": true,
+      "audience": [
+        "熟齡"
+      ],
+      "days": 1,
+      "budget_per_person_twd": 2200,
+      "price_basis": "每人整趟模擬估算，含虛構規劃與交通占位項，不含實際門票、餐食、住宿及保險；非正式報價。",
+      "price_unit": "TWD/person/trip",
+      "price_includes": [
+        "示範規劃費（虛構）",
+        "示範交通費占位（未核實）"
+      ],
+      "price_excludes": [
+        "實際門票",
+        "餐食",
+        "住宿",
+        "保險及個人消費"
+      ],
+      "pricing_assumptions": [
+        "為規則匹配教學刻意設定的數字，不依官方價格推算",
+        "不區分成人兒童、不代表庫存或出團承諾"
+      ],
+      "styles": [
+        "自然觀景"
+      ],
+      "activity_level": "低",
+      "research_ids": [
+        "TW-004"
+      ],
+      "itinerary": [
+        {
+          "day_index": 1,
+          "research_ids": [
+            "TW-004"
+          ],
+          "description": "示範安排：以大鵬灣遊客中心為主題，討論觀景與休息節奏。實際動線、車程、停留及可參加項目待確認。"
+        }
+      ],
+      "event_requirements": [],
+      "pending_confirmation": [
+        "實際費用與包含內容",
+        "出遊日開放與臨時公告",
+        "交通、移動與休息動線",
+        "可及性、供應及適用年齡"
+      ],
+      "reviewed_on": "2026-10-20"
+    },
+    {
+      "id": "MOCK-011",
+      "title": "向山・建築手帳提案",
+      "is_mock": true,
+      "audience": [
+        "情侶"
+      ],
+      "days": 1,
+      "budget_per_person_twd": 3200,
+      "price_basis": "每人整趟模擬估算，含虛構規劃與交通占位項，不含實際門票、餐食、住宿及保險；非正式報價。",
+      "price_unit": "TWD/person/trip",
+      "price_includes": [
+        "示範規劃費（虛構）",
+        "示範交通費占位（未核實）"
+      ],
+      "price_excludes": [
+        "實際門票",
+        "餐食",
+        "住宿",
+        "保險及個人消費"
+      ],
+      "pricing_assumptions": [
+        "為規則匹配教學刻意設定的數字，不依官方價格推算",
+        "不區分成人兒童、不代表庫存或出團承諾"
+      ],
+      "styles": [
+        "文化建築"
+      ],
+      "activity_level": "低",
+      "research_ids": [
+        "TW-002"
+      ],
+      "itinerary": [
+        {
+          "day_index": 1,
+          "research_ids": [
+            "TW-002"
+          ],
+          "description": "示範安排：以向山遊客中心為主題，討論觀景與休息節奏。實際動線、車程、停留及可參加項目待確認。"
+        }
+      ],
+      "event_requirements": [],
+      "pending_confirmation": [
+        "實際費用與包含內容",
+        "出遊日開放與臨時公告",
+        "交通、移動與休息動線",
+        "可及性、供應及適用年齡"
+      ],
+      "reviewed_on": "2026-10-20"
+    }
+  ]
+}
