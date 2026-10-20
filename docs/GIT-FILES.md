@@ -1,6 +1,6 @@
 # 首次Commit檔案清單
 
-整理日期：2026-10-21。目標為本機獨立儲存庫main分支；沒有origin、沒有選定遠端或推送。GitHub CLI登入有效，但特定遠端寫入權限尚未驗證。
+整理日期：2026-10-21。首次清單先完成本機獨立儲存庫main分支；後續取得使用者同意後，已將這51個檔案推送至私人 [ian09270927/taiwan-travel-agent](https://github.com/ian09270927/taiwan-travel-agent)，並核對遠端與本機Commit。排除規則保持不變，未上傳本機成品或歷史工作快照。
 
 ## 納入本機Commit（51個檔案）
 
@@ -80,4 +80,4 @@ README已明示輸出媒體、Notion私人交接與content-runs不包含於新�
 
 ## 遠端確認
 
-推送前須確認GitHub真正URL、公開／私人、是否有既有歷史、寫入權限及本清單。沒有確認不執行remote add、push或建立雲端儲存庫。操作步驟見 [GIT-PUBLISH.md](GIT-PUBLISH.md)。
+本次目標與清單已確認並完成私人推送。未來若變更目標或可見度，仍須先核對真正URL、既有歷史、寫入權限及清單，不自行覆寫。操作步驟見 [GIT-PUBLISH.md](GIT-PUBLISH.md)。
