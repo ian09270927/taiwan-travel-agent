@@ -122,7 +122,7 @@ def normalize(row, source, queried_on, mock=False):
         raise ValueError('活動起訖日期反向')
     return {'id':rid, 'name':name, 'region':region, 'kind':kind,
         'description':text(row.get('Description')),
-        'event_start':start, 'event_end':end, 'source_updated_at':row.get('UpdateTime'),
+        'event_start':start, 'event_end':end, 'event_status':row.get('EventStatus'), 'source_updated_at':row.get('UpdateTime'),
         'source_ids':[source['id']], 'source_url':None if mock else source['url'],
         'dataset_url':None if mock else source['dataset_url'], 'queried_on':None if mock else queried_on,
         'is_mock':mock, 'verification_status':'模擬資料' if mock else '待確認',

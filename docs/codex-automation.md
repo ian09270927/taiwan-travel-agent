@@ -1,5 +1,7 @@
 # Codex 排程遷移與驗收
 
+> 本頁記錄初次遷移的待審核模式。其後網站擁有者已明確改為檢查後直接發布，現行規則及最新驗收見[近期活動自動發布](automatic-publication.md)。Codex排程時間維持每週一09:00，GitHub不另排週期工作。
+
 2026-10-21，Asia/Taipei。使用者指定「在Codex完成排程自動化，GitHub跟隨Codex更新」。
 
 ## 現行架構

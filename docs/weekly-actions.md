@@ -1,5 +1,7 @@
 # 每週旅遊情報：Codex 排程與 GitHub 同步
 
+> **最新規則（2026-10-21）：**網站擁有者已授權近期活動檢查後直接發布到正式網站，不再走下文的codex-review人工審核模式。現行操作以[自動發布說明](automatic-publication.md)及[Codex操作手冊](../automation/travel-weekly/CODEX-RUNBOOK.md)為準。以下保留遷移初期、來源與手動測試的歷史說明；舊「不發布」限制已由新授權取代，但來源、安全及禁止編造規則不變。
+
 2026-10-21已依使用者要求遷移至Codex排程。報告日期使用 Asia/Taipei。Codex負責執行及將待審核稿同步到GitHub的codex-review分支；GitHub Actions僅供手動測試。未更新正式網站、Notion或社群。[Codex操作手冊](../automation/travel-weekly/CODEX-RUNBOOK.md)、[遷移驗收](codex-automation.md)。
 
 ## 排程與手動入口
