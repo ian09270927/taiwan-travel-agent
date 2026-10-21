@@ -1,5 +1,7 @@
 # 每週Actions示範驗收
 
+> 歷史紀錄：以下為遷移前GitHub週期排程及手動測試。2026-10-21已改由Codex主控，GitHub週期觸發移除；現行狀態以[Codex遷移驗收](codex-automation.md)為準。下文「下次GitHub排程」不再適用，保留原實測證據供追溯。
+
 日期：2026-10-21（Asia/Taipei）。以下是本次專案證據，不沿用其他專案的Actions執行結果。
 
 | 項目 | 已觀察狀態 |

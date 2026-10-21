@@ -1,14 +1,15 @@
-# 每週旅遊情報：GitHub Actions 示範
+# 每週旅遊情報：Codex 排程與 GitHub 同步
 
-建立與來源查核日期：2026-10-21；報告日期使用 Asia/Taipei。程式只產生待審核草稿，沒有AI、網站更新、Git提交、Notion或正式發布步驟。
+2026-10-21已依使用者要求遷移至Codex排程。報告日期使用 Asia/Taipei。Codex負責執行及將待審核稿同步到GitHub的codex-review分支；GitHub Actions僅供手動測試。未更新正式網站、Notion或社群。[Codex操作手冊](../automation/travel-weekly/CODEX-RUNBOOK.md)、[遷移驗收](codex-automation.md)。
 
 ## 排程與手動入口
 
-- [.github/workflows/weekly-report.yml](../.github/workflows/weekly-report.yml)：UTC `0 1 * * 1`＝台北每週一09:00（UTC+8）。工作內 TZ=Asia/Taipei，Python另使用明確+08:00，避免依賴runner預設時區。
+- Codex App排程「旅行社每週情報與 GitHub 同步」：每週一09:00 Asia/Taipei；附於本專案對話。需要電腦開機與App執行，受帳戶用量、網路及本機授權限制。[官方說明](https://learn.chatgpt.com/docs/automations)。
+- [.github/workflows/weekly-report.yml](../.github/workflows/weekly-report.yml)已移除schedule，只留workflow_dispatch。原先UTC `0 1 * * 1`已停止使用，避免雙重排程。
 - 已透過 GitHub API確認儲存庫 [ian09270927/taiwan-travel-agent](https://github.com/ian09270927/taiwan-travel-agent) 的預設分支為 main。本機分支也是main；遠端安裝及實測結果另見[驗收紀錄](weekly-actions-acceptance.md)。
-- 僅 schedule、workflow_dispatch；不因push自動執行。排程固定live模式，手動預設fixture以免誤認模擬擷取；可選live。
+- Codex排程使用live；GitHub手動入口預設fixture，亦可選live，不因push自動擷取。
 - 工作要求在預設分支執行。週報、來源紀錄、錯誤與去重結果上傳為保留14天的Actions Artifact；失敗也嘗試上傳。未到擷取步驟就沒有週報，不假造空白成功。
-- 排程可能延遲或漏觸發，尤其整點繁忙時；09:00是指定排程時間，非準時服務保證。手動成功不能證明schedule已觸發。[GitHub排程規則](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows)、[手動執行條件](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow?tool=cli)。
+- 手動成功不能證明Codex到點已觸發；首次真正排程仍另行驗收。GitHub手動測試方式依[手動執行條件](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow?tool=cli)。
 
 ## 來源及使用界線
 
@@ -43,7 +44,7 @@ python automation/travel-weekly/collect_weekly.py --mode live --out .build/weekl
 
 Windows可用本機Python完整路徑；輸出必須是尚不存在的新目錄，避免混入上次成功檔。本機fixture明示虛構，不會連網；live失敗絕不降級成fixture。測試中模擬HTTP拒絕也會檢查「失敗有紀錄、沒有成功週報」。
 
-遠端檔案已在main後，於GitHub → Actions → 每週旅遊情報（待審核）→ Run workflow，branch選main，分別跑fixture與live。或使用CLI：
+遠端檔案已在main後，於GitHub → Actions → 旅遊情報手動測試（排程由 Codex 管理）→ Run workflow，branch選main，分別跑fixture與live。或使用CLI：
 
 ```powershell
 gh workflow run weekly-report.yml --repo ian09270927/taiwan-travel-agent --ref main -f mode=fixture
@@ -53,12 +54,12 @@ gh run view <RUN_ID> --repo ian09270927/taiwan-travel-agent
 gh run download <RUN_ID> --repo ian09270927/taiwan-travel-agent --dir .build/artifact-<RUN_ID>
 ```
 
-需檢查事件為workflow_dispatch、分支main、預期SHA、工作結論及下載Artifact內容。未來第一個真正schedule事件才可把排程觸發標通過；不需要等待它才交付本機／手動測試紀錄。
+需檢查事件為workflow_dispatch、分支main、預期SHA、工作結論及下載Artifact內容；這些只驗收GitHub手動入口，不驗證Codex排程。Codex的執行及同步證據另依操作手冊留存。
 
 ## AI、額度與發布
 
-本示範不需要AI API、付費旅遊API、排程服務或額外Secrets。使用Python範本；限制是沒有自然語言推理、客群自動認證、人工事實查核或商品核價。GitHub帳戶的Actions分鐘數、儲存與組織政策可能限制執行；未購買額度，沒有宣稱私人儲存庫無限免費。
+擷取與Python範本不需要AI API、付費旅遊API或額外Secrets；Codex排程由目前Codex帳戶執行Agent，仍消耗相應用量，不代表無限免費。範本沒有客群自動認證、人工事實查核或商品核價。GitHub手動測試另受Actions分鐘數、儲存與組織政策限制，未購買額度。
 
 若日後加入AI，先確認供應商、付費、資料使用與輸出審核政策，金鑰僅放GitHub Actions Secrets且不得傳到前端／Artifact；本版ai_call=not_used不是已驗證AI成功。AI不能補造來源沒有的價格日期。
 
-發布須另經內容人工審核、實際旅行條件確認及對具體目標的授權。此工作只有contents:read，沒有commit、push、deploy、寄送或網站寫入；GitHub Artifact是審核資料保存，不是網站公開發布。安裝工作流程到main的Git推送可能觸發既有Vercel重建，但這次不修改site/且不將草稿寫入網站。
+發布須另經內容人工審核、實際旅行條件確認及授權。GitHub測試工作仍只有contents:read，沒有推送或發布步驟；Codex同步器僅推送codex-review的review-queue兩檔，不推送main、部署、寄送或寫入正式網站。GitHub Artifact／審核分支是審核保存，不是網站內容發布。Git整合可能重建原有網站或分支預覽，但草稿不在site/，本次不改正式旅遊內容。

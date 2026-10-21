@@ -1,9 +1,7 @@
-name: 每週旅遊情報（待審核）
+name: 旅遊情報手動測試（排程由 Codex 管理）
 
 on:
-  schedule:
-    # UTC：每週一 01:00 = Asia/Taipei 每週一 09:00（UTC+08:00）
-    - cron: '0 1 * * 1'
+  # 週期排程由 Codex App 管理；此處只保留人工測試，避免雙重排程。
   workflow_dispatch:
     inputs:
       mode:
@@ -27,7 +25,7 @@ jobs:
     env:
       TZ: Asia/Taipei
       PYTHONUTF8: '1'
-      MODE: ${{ github.event_name == 'schedule' && 'live' || inputs.mode }}
+      MODE: ${{ inputs.mode }}
     steps:
       - name: 讀取程式（固定版本，不保留 Git 憑證）
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2

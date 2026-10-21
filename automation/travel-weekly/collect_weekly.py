@@ -182,11 +182,12 @@ def collect(mode, out, now=None):
     out = Path(out)
     out.mkdir(parents=True, exist_ok=False)  # 防止混入上次成功的週報
     config = json.loads((HERE/'sources.json').read_text(encoding='utf-8'))
-    result = {'schema_version':'weekly-review-1.0', 'timezone':'Asia/Taipei', 'cron_timezone':'UTC',
-        'cron':'0 1 * * 1', 'executed_at':now.isoformat(), 'mode':mode,
-        'trigger':os.environ.get('GITHUB_EVENT_NAME', 'local'),
+    result = {'schema_version':'weekly-review-1.0', 'timezone':'Asia/Taipei',
+        'scheduler':os.environ.get('TRAVEL_SCHEDULER', 'github_manual' if os.environ.get('GITHUB_EVENT_NAME') else 'local_manual'),
+        'github_cron_enabled':False, 'executed_at':now.isoformat(), 'mode':mode,
+        'trigger':os.environ.get('TRAVEL_TRIGGER', os.environ.get('GITHUB_EVENT_NAME', 'local_manual')),
         'run_id':os.environ.get('GITHUB_RUN_ID'), 'git_ref':os.environ.get('GITHUB_REF'), 'git_sha':os.environ.get('GITHUB_SHA'),
-        'review_status':'pending_review', 'schedule_trigger':'observed' if os.environ.get('GITHUB_EVENT_NAME') == 'schedule' else 'not_observed',
+        'review_status':'pending_review', 'schedule_trigger':'observed' if os.environ.get('TRAVEL_TRIGGER') == 'codex_scheduled' else 'not_observed',
         'ai_call':'not_used', 'website_update':'not_attempted', 'publication':'not_attempted',
         'sources_configured':len(config['sources']) if mode == 'live' else 1, 'sources_attempted':0,
         'sources_succeeded':0, 'raw_count':0, 'invalid_count':0, 'sources':[], 'errors':[], 'warnings':[],
@@ -242,7 +243,7 @@ def collect(mode, out, now=None):
     write_json(out/'records.json', {'is_mock':mode=='fixture','review_status':'pending_review','items':unique})
     write_json(out/'run.json', result)
     summary = '# 旅遊週報執行紀錄\n\n' + ('**教學模擬：非真實旅遊資料。**\n\n' if mode=='fixture' else '')
-    summary += f"時區：Asia/Taipei；UTC cron：0 1 * * 1。模式：{mode}。\n\n"
+    summary += f"時區：Asia/Taipei；週期排程由Codex管理，GitHub僅手動測試。模式：{mode}。\n\n"
     summary += '\n'.join(f'- {k}：{result[k]}' for k in ['status','schedule_trigger','sources_configured','sources_attempted','sources_succeeded','raw_count','unique_count','duplicate_count','invalid_count','conflict_count','excluded_count','report_item_count','data_fetch','ai_call','weekly_report','website_update','publication'])
     summary += f"\n- errors：{len(result['errors'])}（詳見run.json，不含原始電話或圖片）\n"
     (out/'summary.md').write_text(summary, encoding='utf-8')
