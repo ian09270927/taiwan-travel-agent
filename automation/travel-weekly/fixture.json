@@ -1,0 +1,12 @@
+{
+  "is_mock": true,
+  "label": "教學模擬，以下名稱、活動日期及地點均為虛構，非真實景點或報價",
+  "items": [
+    {"id":"DEMO-A","name":"模擬親子探索館","region":"模擬北區","kind":"attraction"},
+    {"id":"DEMO-A","name":"模擬親子探索館","region":"模擬北區","kind":"attraction"},
+    {"id":"DEMO-B","name":"模擬湖畔步道","region":"模擬中區","kind":"attraction"},
+    {"id":"DEMO-B2","name":"模擬湖畔步道","region":"模擬中區","kind":"attraction"},
+    {"id":"DEMO-C","name":"模擬文化活動","region":"模擬南區","kind":"event","event_start":"2026-10-26","event_end":"2026-10-27"},
+    {"id":"DEMO-BAD","name":"","region":"模擬區","kind":"attraction"}
+  ]
+}

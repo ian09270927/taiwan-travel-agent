@@ -1,0 +1,25 @@
+{
+  "checked_on": "2026-10-21",
+  "license_name": "政府資料開放授權條款-第1版",
+  "license_url": "https://data.gov.tw/licenses",
+  "sources": [
+    {
+      "id": "TOURISM-ATTRACTION",
+      "kind": "attraction",
+      "publisher": "交通部觀光署",
+      "dataset_url": "https://data.gov.tw/dataset/7777",
+      "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip",
+      "member": "AttractionList.json",
+      "root_key": "Attractions"
+    },
+    {
+      "id": "TOURISM-EVENT",
+      "kind": "event",
+      "publisher": "交通部觀光署",
+      "dataset_url": "https://data.gov.tw/dataset/7778",
+      "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Event-json.zip",
+      "member": "EventList.json",
+      "root_key": "Events"
+    }
+  ]
+}
