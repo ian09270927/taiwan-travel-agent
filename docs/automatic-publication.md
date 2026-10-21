@@ -22,4 +22,16 @@ Codex每週一09:00 Asia/Taipei → 官方公開資料擷取 → 來源與授權
 
 [操作手冊](../automation/travel-weekly/CODEX-RUNBOOK.md)定義每週命令。準備本機資料不帶--push；正式更新加--push。發布器先寫git_updated_deployment_unverified，直到Vercel READY及正式網址資料核對後，才在本期publication.json記published_verified。失敗或未驗證狀態分開列出。
 
-本次檢查：29項Python測試通過，包含模擬、來源失敗、舊資料、取消、過期、遠期、來源鏈及腳本跳脫。實際擷取2/2來源、7346原始、7062唯一、284重複、錯誤0；已準備60筆近期活動，尚待本次瀏覽器與部署驗收補記。
+## 2026-10-21實際發布結果
+
+- Codex原生排程ID仍為github，已更新名稱為「台灣近期活動｜每週自動更新網站」，ACTIVE，每週一09:00 Asia/Taipei；提示詞已明確允許檢查後推送main並驗證正式部署，不等待人工審核。未新增第二個排程。
+- 29項Python測試通過：模擬、來源失敗、舊資料、取消、過期、遠期、來源鏈、輸出白名單及腳本跳脫。秘密規則掃描通過；非絕對無敏感資訊保證。
+- Codex實際手動執行新發布流程：2/2來源成功，7346原始、7062唯一、284重複、錯誤0；產出60筆近期活動。原週報草稿仍保留，但沒有阻擋活動發布。
+- 本機Edge在1440／768／360px的搜尋、地區篩選、空結果、載入更多與無水平溢出皆通過；日期移至活動結束後的過期排除通過，沒有頁面JavaScript錯誤。已檢視桌機與手機截圖。未實測Safari、Firefox與實體手機。
+- 首次版面／資料提交81c84da；自動發布器實際只推送兩個活動資料檔，提交`76a4990bccd5e67f3b620582f59f70fcd64099a1`。本機快轉更新後，原README及Skill未提交修改保留。
+- Vercel部署`dpl_54686YDGVhb4YKDQQkHVhiuvxqpn`為production／READY，Git SHA與76a4990一致，正式別名taiwan-travel-agent.vercel.app指向該部署。
+- 正式網址HTTP200；讀回/data/latest-events.json確認60筆、data_as_of=2026-10-21、generated_at=2026-10-21T08:42:01.635046+08:00，來源SHA-256與本次輸出一致。正式頁面搜尋、地區、載入更多、360px無溢出均通過；本期publication.json已標published_verified。
+
+正式入口：[近期活動](https://taiwan-travel-agent.vercel.app/#activities)。證據留於本機content-runs/2026-10-21-auto-publish-01/（本機QA）與auto-publish-02/（實際自動發布器與正式驗收），Git排除；本文件後續補記不代表重新擷取。沒有社群、Notion、訂位或名單服務。
+
+**仍待驗證：**下一個真正Codex排程回合（預定2026-10-26 09:00），本次為codex_manual，不能把它當成到點觸發成功。本機排程需要電腦開機、App保持執行、網路與授權可用；未購買額外API服務。
