@@ -19,4 +19,19 @@
 
 ## 本次驗收狀態
 
-原生排程已建立並確認ACTIVE；GitHub週期觸發移除、同步器與即時試跑的最後結果將補記於此。先前GitHub兩次成功run僅為原模式歷史證據，不充當本次Codex排程驗收。
+| 項目 | 本次實際結果 |
+|---|---|
+| Codex原生排程 | App工具建立並view讀回，ID=github、ACTIVE、本對話、每週一09:00；本機時區台北 |
+| GitHub週期觸發 | 提交37ff705已推送main；從GitHub讀回YAML確認只有workflow_dispatch，沒有schedule |
+| 本機測試 | 21項通過：原擷取17項＋同步輸入拒絕／白名單4項；YAML與秘密規則掃描通過 |
+| Codex立即手動試跑 | scheduler=codex、trigger=codex_manual；2/2來源成功、7346原始、284重複、7062唯一、無效0、錯誤0，12筆待審核摘錄 |
+| GitHub跟隨同步 | 推送成功；僅新增review-queue/2026-10-21/weekly-report.md與run-summary.json；遠端commit=c4babb576b94686c60c98c14b56c67140411bb89 |
+| 原有工作保存 | 同步前後main分支、Git index SHA-256及git status一致；原Skill、README等未提交內容未納入 |
+| 重複同步 | 同一輸入第二次回傳no_changes，沒有新增commit |
+| Codex真正到點觸發 | not_observed，須待下週一實際回合；不能用手動試跑充當通過 |
+| 額外AI API | not_used；Codex Agent執行仍受原帳戶用量限制 |
+| 正式網站／Notion／社群發布 | not_attempted；未修改site/或套用正式內容 |
+
+本機證據在content-runs/2026-10-21-codex-manual-01/：run.json、weekly-report.md、git-before.json、migration-checks.json、github-sync.json（最後一次為no_changes）。此資料夾不進Git。遠端草稿可在[GitHub審核資料夾](https://github.com/ian09270927/taiwan-travel-agent/tree/codex-review/review-queue/2026-10-21)查看；私人儲存庫需登入且有權限。
+
+本次遷移與手動驗收均成功；先前GitHub兩次成功run僅為歷史證據，沒有拿來充當Codex排程觸發驗收。沒有新建GitHub PR，也未新增其他週期排程。
