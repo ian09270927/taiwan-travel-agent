@@ -4,7 +4,7 @@
 
 ## 快速開啟
 
-線上網站：[https://taiwan-travel-agent.vercel.app/](https://taiwan-travel-agent.vercel.app/)。已部署至Vercel正式環境，網站可公開瀏覽；GitHub儲存庫保持私人。設定與驗證見 [部署紀錄](docs/DEPLOYMENT.md)。
+線上網站：[https://taiwan-travel-agent.vercel.app/](https://taiwan-travel-agent.vercel.app/)。已部署至Vercel正式環境，網站可公開瀏覽。GitHub 公開版收錄程式與專案文件。設定與驗證見 [部署紀錄](docs/DEPLOYMENT.md)。
 
 用瀏覽器直接開啟 [index.html](index.html)，或 [site/index.html](site/index.html)。不需安裝、帳號、API Key或資料庫。
 
@@ -76,4 +76,4 @@ git log -1 --oneline
 
 已完成本機規則／瀏覽器測試、複製／下載、錯誤替代流程及360／768／1440px排版；套用後以瀏覽當日台北日期再檢查根入口與手機畫面。
 
-尚未驗證手機／平板實機、Safari／Firefox、完整螢幕閱讀器及實際瀏覽器200%縮放；未完成正式核價、當日官方異動查核、供應或收件。GitHub私人儲存庫推送與Vercel正式環境部署已完成。
+尚未驗證手機／平板實機、Safari／Firefox、完整螢幕閱讀器及實際瀏覽器200%縮放；未完成正式核價、當日官方異動查核、供應或收件。首次 GitHub 推送與 Vercel 正式環境部署已完成。

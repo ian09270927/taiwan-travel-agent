@@ -5,20 +5,20 @@
 ## 執行順序
 
 1. 在本專案根目錄讀AGENTS.md、此檔，確認Git狀態與origin；保留既有未提交修改，不能夾帶進提交。
-2. 使用Python3.12；此機器可用 C:/Users/ian09/AppData/Local/Programs/Python/Python312/python.exe。建立新的content-runs/YYYY-MM-DD-codex-NN/，不可覆寫歷史稿。真正排程回合使用codex_scheduled，手動測試用codex_manual。
+2. 使用 Python 3.12，以下範例適用於 Windows Python Launcher，執行前用 `py -3.12 --version` 確認。建立新的content-runs/YYYY-MM-DD-codex-NN/，不可覆寫歷史稿。真正排程回合使用codex_scheduled，手動測試用codex_manual。
 
 ```powershell
 $env:PYTHONUTF8='1'
 $env:TRAVEL_SCHEDULER='codex'
 $env:TRAVEL_TRIGGER='codex_scheduled'
-& 'C:/Users/ian09/AppData/Local/Programs/Python/Python312/python.exe' automation/travel-weekly/collect_weekly.py --mode live --out content-runs/YYYY-MM-DD-codex-NN
+py -3.12 automation/travel-weekly/collect_weekly.py --mode live --out content-runs/YYYY-MM-DD-codex-NN
 ```
 
 3. 確認run.json擷取成功、官方來源齊全、錯誤0、無衝突；檢查資料日期、去重與無效計數。不使用fixture替代實際資料、不改寫來源查詢日。失敗時保留紀錄、停止發布，網站保留前版。
 4. 執行發布器（使用者已授權，不再詢問人工審核）：
 
 ```powershell
-& 'C:/Users/ian09/AppData/Local/Programs/Python/Python312/python.exe' automation/travel-weekly/publish_latest.py --run-dir content-runs/YYYY-MM-DD-codex-NN --push
+py -3.12 automation/travel-weekly/publish_latest.py --run-dir content-runs/YYYY-MM-DD-codex-NN --push
 ```
 
 它只接受當日live資料，篩選正在進行或未來60天內開始、未取消、日期有效且來源鏈一致的活動；最多60筆，逐筆保留來源與查詢日。不發布價格、營業時間、班次、電話、行銷敘述或模擬商品。若無可用活動，停止並回報，不清空前版。

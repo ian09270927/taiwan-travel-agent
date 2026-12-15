@@ -10,7 +10,7 @@
 
 ## 實測結果
 
-使用獨立無頭Microsoft Edge及既有Playwright，規則測試搭配真實瀏覽器操作，共23項檢查通過。參考測試日注入2026-10-20，另以其他日期測試過期；不修改來源日期。完整明細及截圖見 [validation.json](../content-runs/2026-10-20-08/validation.json) 與本期 output/playwright/。
+使用獨立無頭Microsoft Edge及既有Playwright，規則測試搭配真實瀏覽器操作，共23項檢查通過。參考測試日注入2026-10-20，另以其他日期測試過期；不修改來源日期。完整明細與截圖保存在原工作區的 content-runs 和 output/playwright 目錄。公開版的驗收摘要見下表。
 
 | PRD關卡 | 實測內容與結果 |
 |---|---|
