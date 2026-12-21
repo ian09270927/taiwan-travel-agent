@@ -1,134 +1,24 @@
 {
   "schema_version": "events-1.0",
-  "generated_at": "2026-12-14T10:51:24.076562+08:00",
+  "generated_at": "2026-12-21T11:23:24.042130+08:00",
   "timezone": "Asia/Taipei",
-  "data_as_of": "2026-12-14",
+  "data_as_of": "2026-12-21",
   "window_days": 60,
-  "total_matching": 98,
-  "excluded_events": 1228,
+  "total_matching": 93,
+  "excluded_events": 1245,
   "policy": "owner_authorized_auto_after_checks",
   "source_name": "交通部觀光署｜活動－觀光資訊資料庫",
   "source_url": "https://data.gov.tw/dataset/7778",
-  "source_payload_sha256": "aad1bf44abd9a723b2a4749b5b0789b06ae8d015a728452cabc346cb8dadc709",
+  "source_payload_sha256": "42354eb6adeb0eb290afbdfd3f92613ea23e556ea98a0f4bce02c0173318c445",
   "notice": "官方開放資料自動整理，非逐筆人工查核。公告期間不代表每日演出；異動、票務及交通請以主辦單位公告為準。",
   "items": [
-    {
-      "id": "Event_A15010100H_005791",
-      "name": "2026花現東海岸小旅行",
-      "region": "花蓮縣壽豐鄉",
-      "start": "2026-01-01",
-      "end": "2026-12-15",
-      "queried_on": "2026-12-14",
-      "source_id": "TOURISM-EVENT",
-      "source_url": "https://data.gov.tw/dataset/7778",
-      "is_mock": false
-    },
-    {
-      "id": "Event_371020000A_004236",
-      "name": "2026金門老兵召集令",
-      "region": "金門縣金湖鎮",
-      "start": "2026-09-30",
-      "end": "2026-12-15",
-      "queried_on": "2026-12-14",
-      "source_id": "TOURISM-EVENT",
-      "source_url": "https://data.gov.tw/dataset/7778",
-      "is_mock": false
-    },
-    {
-      "id": "Event_376550000A_000960",
-      "name": "2026 花蓮購物節",
-      "region": "花蓮縣花蓮市",
-      "start": "2026-06-26",
-      "end": "2026-12-16",
-      "queried_on": "2026-12-14",
-      "source_id": "TOURISM-EVENT",
-      "source_url": "https://data.gov.tw/dataset/7778",
-      "is_mock": false
-    },
-    {
-      "id": "Event_376420000A_000365",
-      "name": "感恩十載謝平安系列活動｜文化展示Ｘ平安遶境Ｘ民俗體驗",
-      "region": "宜蘭縣五結鄉",
-      "start": "2026-11-18",
-      "end": "2026-12-18",
-      "queried_on": "2026-12-14",
-      "source_id": "TOURISM-EVENT",
-      "source_url": "https://data.gov.tw/dataset/7778",
-      "is_mock": false
-    },
-    {
-      "id": "Event_382000000A_004126",
-      "name": "2026「LOVE匯新莊」學生社團耶誕音樂會",
-      "region": "新北市新莊區",
-      "start": "2026-12-11",
-      "end": "2026-12-19",
-      "queried_on": "2026-12-14",
-      "source_id": "TOURISM-EVENT",
-      "source_url": "https://data.gov.tw/dataset/7778",
-      "is_mock": false
-    },
-    {
-      "id": "Event_382000000A_004116",
-      "name": "115年冬季新北好茶",
-      "region": "新北市坪林區",
-      "start": "2026-12-04",
-      "end": "2026-12-20",
-      "queried_on": "2026-12-14",
-      "source_id": "TOURISM-EVENT",
-      "source_url": "https://data.gov.tw/dataset/7778",
-      "is_mock": false
-    },
-    {
-      "id": "Event_376430000A_006854",
-      "name": "2026仙草嘉年華",
-      "region": "桃園市楊梅區",
-      "start": "2026-12-05",
-      "end": "2026-12-20",
-      "queried_on": "2026-12-14",
-      "source_id": "TOURISM-EVENT",
-      "source_url": "https://data.gov.tw/dataset/7778",
-      "is_mock": false
-    },
-    {
-      "id": "Event_376430000A_007114",
-      "name": "2026天光威購節",
-      "region": "桃園市中壢區",
-      "start": "2026-10-24",
-      "end": "2026-12-20",
-      "queried_on": "2026-12-14",
-      "source_id": "TOURISM-EVENT",
-      "source_url": "https://data.gov.tw/dataset/7778",
-      "is_mock": false
-    },
-    {
-      "id": "Event_376430000A_007127",
-      "name": "2026桃園富岡鐵道藝術生活節",
-      "region": "桃園市楊梅區",
-      "start": "2026-12-05",
-      "end": "2026-12-20",
-      "queried_on": "2026-12-14",
-      "source_id": "TOURISM-EVENT",
-      "source_url": "https://data.gov.tw/dataset/7778",
-      "is_mock": false
-    },
-    {
-      "id": "Event_376430000A_007134",
-      "name": "2026桃園藝術巡演楊梅場-FOCASA馬戲團《馬戲探險家》馬戲表演(配合富岡鐵道藝術 生活節)",
-      "region": "桃園市楊梅區",
-      "start": "2026-12-05",
-      "end": "2026-12-20",
-      "queried_on": "2026-12-14",
-      "source_id": "TOURISM-EVENT",
-      "source_url": "https://data.gov.tw/dataset/7778",
-      "is_mock": false
-    },
     {
       "id": "Event_376420000A_000346",
       "name": "二結王公文化祭｜二結王公廟240週年系列活動",
       "region": "宜蘭縣五結鄉",
       "start": "2026-09-19",
       "end": "2026-12-23",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -139,7 +29,7 @@
       "region": "新北市三重區",
       "start": "2026-10-29",
       "end": "2026-12-27",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -150,7 +40,7 @@
       "region": "新北市板橋區",
       "start": "2026-11-12",
       "end": "2026-12-27",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -161,7 +51,40 @@
       "region": "新北市鶯歌區",
       "start": "2026-07-30",
       "end": "2026-12-27",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
+      "source_id": "TOURISM-EVENT",
+      "source_url": "https://data.gov.tw/dataset/7778",
+      "is_mock": false
+    },
+    {
+      "id": "Event_376430000A_007153",
+      "name": "中原文創聖誕節活動《逃跑薑餅人》",
+      "region": "桃園市中壢區",
+      "start": "2026-12-19",
+      "end": "2026-12-27",
+      "queried_on": "2026-12-21",
+      "source_id": "TOURISM-EVENT",
+      "source_url": "https://data.gov.tw/dataset/7778",
+      "is_mock": false
+    },
+    {
+      "id": "Event_397000000A_008285",
+      "name": "壽山動物園｜萌虎慶生派對",
+      "region": "高雄市鼓山區",
+      "start": "2026-12-19",
+      "end": "2026-12-27",
+      "queried_on": "2026-12-21",
+      "source_id": "TOURISM-EVENT",
+      "source_url": "https://data.gov.tw/dataset/7778",
+      "is_mock": false
+    },
+    {
+      "id": "Event_376550000A_001182",
+      "name": "年末花流聖誕節",
+      "region": "花蓮縣花蓮市",
+      "start": "2026-12-19",
+      "end": "2026-12-27",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -172,7 +95,7 @@
       "region": "桃園市桃園區",
       "start": "2026-12-04",
       "end": "2026-12-27",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -183,7 +106,7 @@
       "region": "臺東縣東河鄉",
       "start": "2026-01-01",
       "end": "2026-12-31",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -194,7 +117,7 @@
       "region": "臺中市和平區",
       "start": "2026-07-01",
       "end": "2026-12-31",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -205,7 +128,7 @@
       "region": "臺東縣成功鎮",
       "start": "2026-01-01",
       "end": "2026-12-31",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -216,7 +139,7 @@
       "region": "連江縣南竿鄉",
       "start": "2026-04-29",
       "end": "2026-12-31",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -227,7 +150,7 @@
       "region": "花蓮縣豐濱鄉",
       "start": "2026-01-01",
       "end": "2026-12-31",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -238,7 +161,7 @@
       "region": "桃園市大溪區",
       "start": "2026-10-20",
       "end": "2026-12-31",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -249,7 +172,7 @@
       "region": "屏東縣東港鎮",
       "start": "2026-12-01",
       "end": "2026-12-31",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -260,7 +183,7 @@
       "region": "連江縣南竿鄉",
       "start": "2026-04-01",
       "end": "2026-12-31",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -271,7 +194,7 @@
       "region": "桃園市復興區",
       "start": "2026-10-16",
       "end": "2026-12-31",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -282,7 +205,7 @@
       "region": "桃園市復興區",
       "start": "2026-10-15",
       "end": "2026-12-31",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -293,7 +216,7 @@
       "region": "臺東縣臺東市",
       "start": "2026-01-01",
       "end": "2026-12-31",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -304,7 +227,7 @@
       "region": "臺北市松山區",
       "start": "2026-09-01",
       "end": "2026-12-31",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -315,7 +238,7 @@
       "region": "嘉義縣阿里山鄉",
       "start": "2026-03-01",
       "end": "2026-12-31",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -326,7 +249,7 @@
       "region": "高雄市大寮區",
       "start": "2026-10-01",
       "end": "2026-12-31",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -337,7 +260,7 @@
       "region": "臺南市中西區",
       "start": "2025-10-20",
       "end": "2026-12-31",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -348,7 +271,7 @@
       "region": "臺中市中區",
       "start": "2026-09-01",
       "end": "2026-12-31",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -359,7 +282,7 @@
       "region": "新北市板橋區",
       "start": "2026-11-30",
       "end": "2026-12-31",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -370,7 +293,7 @@
       "region": "連江縣南竿鄉",
       "start": "2026-04-01",
       "end": "2026-12-31",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -381,7 +304,7 @@
       "region": "高雄市鼓山區",
       "start": "2025-10-01",
       "end": "2026-12-31",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -392,7 +315,7 @@
       "region": "臺南市中西區",
       "start": "2025-10-17",
       "end": "2026-12-31",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -403,7 +326,7 @@
       "region": "臺中市中區",
       "start": "2026-09-01",
       "end": "2026-12-31",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -414,7 +337,7 @@
       "region": "新北市瑞芳區",
       "start": "2025-11-07",
       "end": "2026-12-31",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -425,7 +348,7 @@
       "region": "臺中市中區",
       "start": "2026-12-14",
       "end": "2027-01-03",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -436,7 +359,7 @@
       "region": "臺南市中西區",
       "start": "2026-11-27",
       "end": "2027-01-03",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -447,7 +370,7 @@
       "region": "臺中市和平區",
       "start": "2026-09-04",
       "end": "2027-01-03",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -458,7 +381,7 @@
       "region": "高雄市鹽埕區",
       "start": "2026-11-14",
       "end": "2027-01-03",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -469,18 +392,7 @@
       "region": "高雄市前金區",
       "start": "2026-11-13",
       "end": "2027-01-03",
-      "queried_on": "2026-12-14",
-      "source_id": "TOURISM-EVENT",
-      "source_url": "https://data.gov.tw/dataset/7778",
-      "is_mock": false
-    },
-    {
-      "id": "Event_376420000A_000363",
-      "name": "謝平安・龜遊傳藝｜跟著柑仔龜尋五福",
-      "region": "宜蘭縣五結鄉",
-      "start": "2026-11-03",
-      "end": "2027-01-03",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -491,7 +403,7 @@
       "region": "新北市八里區",
       "start": "2026-04-22",
       "end": "2027-01-03",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -502,7 +414,7 @@
       "region": "花蓮縣花蓮市",
       "start": "2026-11-29",
       "end": "2027-01-04",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -513,7 +425,7 @@
       "region": "金門縣金城鎮",
       "start": "2026-12-05",
       "end": "2027-01-06",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -524,7 +436,29 @@
       "region": "宜蘭縣五結鄉",
       "start": "2026-12-10",
       "end": "2027-01-17",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
+      "source_id": "TOURISM-EVENT",
+      "source_url": "https://data.gov.tw/dataset/7778",
+      "is_mock": false
+    },
+    {
+      "id": "Event_376550000A_001179",
+      "name": "2026 洄瀾美展",
+      "region": "花蓮縣吉安鄉",
+      "start": "2026-12-19",
+      "end": "2027-01-17",
+      "queried_on": "2026-12-21",
+      "source_id": "TOURISM-EVENT",
+      "source_url": "https://data.gov.tw/dataset/7778",
+      "is_mock": false
+    },
+    {
+      "id": "Event_376430000A_007151",
+      "name": "桃園市客家文化館開館系列活動",
+      "region": "桃園市龍潭區",
+      "start": "2026-12-19",
+      "end": "2027-01-30",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -535,7 +469,29 @@
       "region": "花蓮縣壽豐鄉",
       "start": "2026-11-28",
       "end": "2027-01-31",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
+      "source_id": "TOURISM-EVENT",
+      "source_url": "https://data.gov.tw/dataset/7778",
+      "is_mock": false
+    },
+    {
+      "id": "Event_376420000A_000363",
+      "name": "謝平安・龜遊傳藝｜跟著柑仔龜尋五福",
+      "region": "宜蘭縣五結鄉",
+      "start": "2026-11-03",
+      "end": "2027-01-31",
+      "queried_on": "2026-12-21",
+      "source_id": "TOURISM-EVENT",
+      "source_url": "https://data.gov.tw/dataset/7778",
+      "is_mock": false
+    },
+    {
+      "id": "Event_382000000A_004155",
+      "name": "2026光映淡水",
+      "region": "新北市淡水區",
+      "start": "2026-12-11",
+      "end": "2027-02-19",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -546,7 +502,7 @@
       "region": "金門縣金沙鎮",
       "start": "2026-08-20",
       "end": "2027-02-26",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -557,7 +513,7 @@
       "region": "臺中市中區",
       "start": "2026-05-13",
       "end": "2027-02-28",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -568,7 +524,18 @@
       "region": "臺中市中區",
       "start": "2026-12-01",
       "end": "2027-02-28",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
+      "source_id": "TOURISM-EVENT",
+      "source_url": "https://data.gov.tw/dataset/7778",
+      "is_mock": false
+    },
+    {
+      "id": "Event_A15010000H_081870",
+      "name": "2026-2027屏東落山風藝術季",
+      "region": "屏東縣車城鄉",
+      "start": "2026-12-20",
+      "end": "2027-03-01",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -579,18 +546,7 @@
       "region": "桃園市中壢區",
       "start": "2026-12-04",
       "end": "2027-03-01",
-      "queried_on": "2026-12-14",
-      "source_id": "TOURISM-EVENT",
-      "source_url": "https://data.gov.tw/dataset/7778",
-      "is_mock": false
-    },
-    {
-      "id": "Event_397000000A_007861",
-      "name": "還是先躺一下再說？ Lay Down",
-      "region": "高雄市鹽埕區",
-      "start": "2026-06-12",
-      "end": "2027-03-01",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -601,7 +557,7 @@
       "region": "臺中市中區",
       "start": "2026-02-15",
       "end": "2027-03-08",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -612,7 +568,7 @@
       "region": "新北市新莊區",
       "start": "2026-04-22",
       "end": "2027-03-14",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -623,7 +579,7 @@
       "region": "臺南市中西區",
       "start": "2026-09-01",
       "end": "2027-03-15",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -634,7 +590,7 @@
       "region": "高雄市茂林區",
       "start": "2026-10-31",
       "end": "2027-03-31",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -645,7 +601,7 @@
       "region": "高雄市茂林區",
       "start": "2026-10-31",
       "end": "2027-03-31",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -656,7 +612,7 @@
       "region": "桃園市復興區",
       "start": "2026-10-15",
       "end": "2027-03-31",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
@@ -667,7 +623,51 @@
       "region": "嘉義縣東石鄉",
       "start": "2026-11-01",
       "end": "2027-03-31",
-      "queried_on": "2026-12-14",
+      "queried_on": "2026-12-21",
+      "source_id": "TOURISM-EVENT",
+      "source_url": "https://data.gov.tw/dataset/7778",
+      "is_mock": false
+    },
+    {
+      "id": "Event_397000000A_007952",
+      "name": "《Mundo Pixar Experience》皮克斯世界巡迴展 台灣站",
+      "region": "高雄市苓雅區",
+      "start": "2026-12-18",
+      "end": "2027-04-18",
+      "queried_on": "2026-12-21",
+      "source_id": "TOURISM-EVENT",
+      "source_url": "https://data.gov.tw/dataset/7778",
+      "is_mock": false
+    },
+    {
+      "id": "Event_A15011100H_002490",
+      "name": "台灣國際觀鳥馬拉松",
+      "region": "臺南市北門區",
+      "start": "2026-12-01",
+      "end": "2027-04-30",
+      "queried_on": "2026-12-21",
+      "source_id": "TOURISM-EVENT",
+      "source_url": "https://data.gov.tw/dataset/7778",
+      "is_mock": false
+    },
+    {
+      "id": "Event_382000000A_003993",
+      "name": "馭風乘浪-古代南島船舶特展",
+      "region": "新北市八里區",
+      "start": "2026-07-24",
+      "end": "2027-05-09",
+      "queried_on": "2026-12-21",
+      "source_id": "TOURISM-EVENT",
+      "source_url": "https://data.gov.tw/dataset/7778",
+      "is_mock": false
+    },
+    {
+      "id": "Event_376550000A_001183",
+      "name": "花創角色集郵巴 POP-UP 可愛能量展",
+      "region": "花蓮縣花蓮市",
+      "start": "2026-12-05",
+      "end": "2027-05-30",
+      "queried_on": "2026-12-21",
       "source_id": "TOURISM-EVENT",
       "source_url": "https://data.gov.tw/dataset/7778",
       "is_mock": false
